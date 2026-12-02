@@ -1,0 +1,6 @@
+{
+  "name": "密信 CipherLink",
+  "description": "支持端到端加密、双向撤回、阅后即焚、安全码校验与跨端实时同步的局域网/VPS加密通讯应用，采用 SQLite WAL 本地高性能存储。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">密信 CipherLink</string>
+    <string name="app_subtitle">端到端加密 · 局域网/VPS 实时同步</string>
+    <string name="nav_chats">会话</string>
+    <string name="nav_discovery">发现节点</string>
+    <string name="nav_network">网络同步</string>
+    <string name="nav_privacy">隐私金库</string>
+    <string name="cd_app_emblem">密信 CipherLink 加密盾牌图标</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_lock_now">立即锁定应用</string>
+    <string name="cd_search">搜索加密会话</string>
+    <string name="cd_send_message">发送端到端加密消息</string>
+    <string name="cd_attach_image">选择加密图片</string>
+    <string name="cd_attach_file">选择加密文件</string>
+    <string name="cd_safety_number">校验安全码指纹</string>
+    <string name="cd_disappearing_timer">设置阅后即焚定时自毁</string>
+    <string name="cd_recall_message">双向撤回消息</string>
+    <string name="cd_copy_text">复制内容</string>
+    <string name="cd_encrypted_badge">端到端加密已开启</string>
+    <string name="cd_verified_badge">安全码已校验</string>
+    <string name="cd_key_warning_badge">密钥已变更或未校验</string>
+    <string name="cd_vault_banner">密信加密网络拓扑视觉背景</string>
+    <string name="cd_close">关闭</string>
+    <string name="cd_refresh_radar">重新扫描局域网节点</string>
+    <string name="cd_manual_connect">手动输入局域网 IP 连接</string>
+    <string name="cd_export_file">导出解密文件</string>
+</resources>
