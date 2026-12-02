@@ -185,7 +185,7 @@ fun PrivacyVaultScreen(
 
                     PrivacyToggleRow(
                         title = "防截屏与最近任务遮罩 (FLAG_SECURE)",
-                        subtitle = "阻止系统截屏、录屏及多任务切换缩略图泄露密文",
+                        subtitle = "开启后阻止系统截屏、录屏及远程投屏/预览串流（实体机推荐开启，投屏或云端预览时将显示黑屏）",
                         checked = settings.flagSecureEnabled,
                         testTag = "toggle_flag_secure",
                         onCheckedChange = onToggleFlagSecure

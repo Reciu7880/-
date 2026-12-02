@@ -35,7 +35,7 @@ data class VaultSettings(
     val transportMode: TransportMode = TransportMode.LAN_P2P,
     val vpsRelayUrl: String = "",
     val vpsRelayToken: String = "",
-    val flagSecureEnabled: Boolean = true,
+    val flagSecureEnabled: Boolean = false,
     val readReceiptsEnabled: Boolean = true,
     val typingIndicatorsEnabled: Boolean = true,
     val appLockEnabled: Boolean = false,
@@ -58,7 +58,7 @@ class SettingsStore(private val context: Context) {
         val TRANSPORT_MODE = stringPreferencesKey("transport_mode")
         val VPS_RELAY_URL = stringPreferencesKey("vps_relay_url")
         val VPS_RELAY_TOKEN = stringPreferencesKey("vps_relay_token")
-        val FLAG_SECURE_ENABLED = booleanPreferencesKey("flag_secure_enabled")
+        val FLAG_SECURE_ENABLED = booleanPreferencesKey("flag_secure_opt_in")
         val READ_RECEIPTS_ENABLED = booleanPreferencesKey("read_receipts_enabled")
         val TYPING_INDICATORS_ENABLED = booleanPreferencesKey("typing_indicators_enabled")
         val APP_LOCK_ENABLED = booleanPreferencesKey("app_lock_enabled")
@@ -82,7 +82,7 @@ class SettingsStore(private val context: Context) {
             }.getOrDefault(TransportMode.LAN_P2P),
             vpsRelayUrl = prefs[Keys.VPS_RELAY_URL] ?: "",
             vpsRelayToken = prefs[Keys.VPS_RELAY_TOKEN] ?: "",
-            flagSecureEnabled = prefs[Keys.FLAG_SECURE_ENABLED] ?: true,
+            flagSecureEnabled = prefs[Keys.FLAG_SECURE_ENABLED] ?: false,
             readReceiptsEnabled = prefs[Keys.READ_RECEIPTS_ENABLED] ?: true,
             typingIndicatorsEnabled = prefs[Keys.TYPING_INDICATORS_ENABLED] ?: true,
             appLockEnabled = prefs[Keys.APP_LOCK_ENABLED] ?: false,
@@ -109,7 +109,7 @@ class SettingsStore(private val context: Context) {
             prefs[Keys.WRAPPED_PRIVATE_KEY_B64] = keyMaterial.wrappedPrivateKeyB64
             prefs[Keys.SHORT_FINGERPRINT] = keyMaterial.shortFingerprint
             prefs[Keys.LAN_LISTEN_PORT] = 42880
-            prefs[Keys.FLAG_SECURE_ENABLED] = true
+            prefs[Keys.FLAG_SECURE_ENABLED] = false
             prefs[Keys.READ_RECEIPTS_ENABLED] = true
             prefs[Keys.TYPING_INDICATORS_ENABLED] = true
         }

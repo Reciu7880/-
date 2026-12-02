@@ -24,7 +24,7 @@
 
 #### 4. SQLite 本地化存储优化与隐私金库
 - **SQLite WAL 高性能读写**：基于 Jetpack Room 显式开启 Write-Ahead Logging（WAL）并发日志模式，对 `(conversationId, timestamp)`、`syncSeq`、`expiresAt` 建立复合索引，提供毫秒级本地消息检索与存储诊断面板。
-- **应用锁与防截屏保护**：默认开启 `FLAG_SECURE` 阻止截屏、录屏及最近任务缩略图泄露；支持 6 位数字 PBKDF2-HMAC-SHA256 加盐 PIN 应用锁，退至后台返回自动上锁。
+- **应用锁与防截屏保护**：支持在「隐私金库」中一键开启 `FLAG_SECURE` 阻止截屏、录屏及最近任务缩略图泄露；支持 6 位数字 PBKDF2-HMAC-SHA256 加盐 PIN 应用锁，退至后台返回自动上锁。
 - **深色加密金库视觉体系**：采用深炭黑曜石层级底色搭配翡翠绿安全态与等宽密码学字体（Space Grotesk + Plus Jakarta Sans + JetBrains Mono），支持手机单栏与平板/折叠屏分栏自适应布局。
 
 ---
